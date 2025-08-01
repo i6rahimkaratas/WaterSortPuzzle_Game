@@ -1,3 +1,4 @@
+#Renkli sıvı puzzle oyunu
 import pygame
 import random
 import json
